@@ -33,7 +33,7 @@ sudo apt install python3-pillow python3-numpy
 
 ```bash
 cd ~/ws_ros2_simulation
-colcon build --packages-select maze_generator
+colcon build --packages-select ros2_gazebo_maze_generator
 source install/setup.bash
 ```
 
@@ -42,7 +42,7 @@ source install/setup.bash
 ## Usage
 
 ```bash
-ros2 run maze_generator generate_maze [OPTIONS]
+ros2 run ros2_gazebo_maze_generator generate_maze [OPTIONS]
 ```
 
 | Argument | Type | Default | Description |
@@ -62,13 +62,13 @@ ros2 run maze_generator generate_maze [OPTIONS]
 Default 50×50 maze (random seed):
 
 ```bash
-ros2 run maze_generator generate_maze
+ros2 run ros2_gazebo_maze_generator generate_maze
 ```
 
 Small reproducible maze saved to `~/mazes/`:
 
 ```bash
-ros2 run maze_generator generate_maze \
+ros2 run ros2_gazebo_maze_generator generate_maze \
   --cells_x 10 --cells_y 10 \
   --seed 42 \
   --name my_maze \
@@ -78,7 +78,7 @@ ros2 run maze_generator generate_maze \
 Custom cell size (3 m × 3 m) with thicker walls:
 
 ```bash
-ros2 run maze_generator generate_maze \
+ros2 run ros2_gazebo_maze_generator generate_maze \
   --cells_x 20 --cells_y 20 \
   --cell_width 3.0 --cell_height 3.0 \
   --wall_thickness 0.4 --wall_height 3.0 \
@@ -88,7 +88,7 @@ ros2 run maze_generator generate_maze \
 Run directly without ROS 2:
 
 ```bash
-python3 maze_generator/generate_maze.py --cells_x 10 --cells_y 10 --seed 42
+python3 ros2_gazebo_maze_generator/generate_maze.py --cells_x 10 --cells_y 10 --seed 42
 ```
 
 ---

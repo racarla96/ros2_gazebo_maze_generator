@@ -1,6 +1,6 @@
 from setuptools import find_packages, setup
 
-package_name = 'maze_generator'
+package_name = 'ros2_gazebo_maze_generator'
 
 setup(
     name=package_name,
@@ -19,7 +19,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'generate_maze = maze_generator.generate_maze:main',
+            'generate_maze = ros2_gazebo_maze_generator.generate_maze:main',
         ],
     },
 )
