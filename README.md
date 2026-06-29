@@ -113,3 +113,11 @@ gz sim -r maze.world
 |---|---|
 | `<name>.png` | Top-down maze image. Black = wall, white = passage. Each cell is 16 px. Surrounded by a 1-cell-wide black border. |
 | `<name>.world` | Gazebo SDF world. Ground plane + directional sun light + static wall box models centred at the world origin. |
+
+---
+
+## Example output
+
+50×50 maze generated with default parameters (`--seed` not set, `--clear_center` enabled):
+
+![Maze example](maze.png)
